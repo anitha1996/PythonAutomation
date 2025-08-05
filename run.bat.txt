@@ -1,0 +1,4 @@
+@echo off
+call venv/scripts/activate
+pytest -v -s -m "regression" --html C:\Users\Dell\PycharmProjects\PythonAutomation\reports\reports.html --browser chrome
+pause

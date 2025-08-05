@@ -1,0 +1,16 @@
+2025-08-03 21:18:55;INFO;*******************Test_01_Admin_Login********************
+2025-08-03 21:18:55;INFO;*******************Verification of Admin page title********************
+2025-08-03 21:19:04;INFO;*******************Verification of Admin page title Matched********************
+2025-08-03 21:48:23;INFO;*******************Test_01_Admin_Login********************
+2025-08-03 21:48:23;INFO;*******************Verification of Admin page title********************
+2025-08-03 21:48:29;INFO;*******************Verification of Admin page title Matched********************
+2025-08-03 21:48:44;INFO;*******************Verification of Admin page login********************
+2025-08-03 21:52:51;INFO;*******************Verification of Admin page login********************
+2025-08-03 21:52:52;INFO;*******************Test_01_Admin_Login********************
+2025-08-03 21:52:52;INFO;*******************Verification of Admin page title********************
+2025-08-03 21:53:02;INFO;*******************Verification of Invalid login********************
+2025-08-03 21:53:08;INFO;*******************Verification of Admin page title Matched********************
+2025-08-03 21:53:17;INFO;*******************Invalid the login********************
+2025-08-03 21:53:28;WARNING;Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/57053075-4d7f-4da4-accd-4f3c51b82dec/window
+2025-08-03 22:00:06;INFO;*******************Test_01_Admin_Login********************
+2025-08-03 22:00:06;INFO;*******************Verification of Admin page title********************
